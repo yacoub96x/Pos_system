@@ -1,0 +1,20 @@
+﻿  console.log
+    [SETUP] JWT_SECRET set: fallback_secret_key
+
+      at Object.<anonymous> (server/jest.setup.js:7:9)
+
+  console.log
+    [SETUP] DB_PATH set: C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\database\test.sqlite
+
+      at Object.<anonymous> (server/jest.setup.js:8:9)
+
+  console.log
+    [dotenv@17.3.1] injecting env (0) from .env -- tip: ≡ƒ¢á∩╕Å  run anywhere with `dotenvx run -- yourcommand`
+
+      at _log (../node_modules/dotenv/lib/main.js:139:11)
+
+  console.log
+    HIT: GET /api/inventory
+
+      at log (server/src/routes/inventory.js:11:11)
+

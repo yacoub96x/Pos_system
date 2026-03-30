@@ -1,0 +1,122 @@
+﻿  console.log
+    [dotenv@17.3.1] injecting env (0) from .env -- tip: ΓÜÖ∩╕Å  specify custom .env file path with { path: '/custom/path/.env' }
+
+      at _log (server/node_modules/dotenv/lib/main.js:139:11)
+
+  console.log
+    [dotenv@17.3.1] injecting env (0) from .env -- tip: ΓÜÖ∩╕Å  suppress all logs with { quiet: true }
+
+      at _log (../node_modules/dotenv/lib/main.js:139:11)
+
+node.exe : FAIL ../tests/in
+tegration/inventory.test.js
+ (5.981 s)
+At line:1 char:1
++ & "C:\Program 
+Files\nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~
+    + CategoryInfo         
+     : NotSpecified: (FAI  
+  L ../tests/i...st.js (   
+ 5.981 s):String) [], R    
+emoteException
+    + FullyQualifiedErrorI 
+   d : NativeCommandError
+ 
+  Test Case 3 ΓÇö 
+Inventory Management
+    ├ù 3.1 - GET 
+/api/inventory returns all 
+products and quantities 
+(68 ms)
+    Γùï skipped 3.2 - GET 
+/api/inventory/low-stock 
+returns products below 
+threshold
+    Γùï skipped 3.3 - POST 
+/api/inventory/adjust 
+(increase) stock
+    Γùï skipped 3.4 - POST 
+/api/inventory/adjust 
+(decrease) stock
+    Γùï skipped 3.5 - 
+low-stock only returns 
+products below threshold 
+after adjustments
+    Γùï skipped 3.6 - 
+Inventory adjustments 
+create log entries
+    Γùï skipped 3.7 - POST 
+/api/sales blocks 
+transactions exceeding 
+stock
+
+  ΓùÅ Test Case 3 ΓÇö 
+Inventory Management ΓÇ║ 
+3.1 - GET /api/inventory 
+returns all products and 
+quantities
+
+    expect(received).toBe(e
+xpected) // Object.is 
+equality
+
+    Expected: 200
+    Received: 404
+
+    [0m [90m 29 |[39m   
+    [33m.[39m[36mset[39
+m([32m'Authorization'[39m
+[33m,[39m [32m`Bearer ${
+adminToken}`[39m)[33m;[3
+9m
+     [90m 30 |[39m
+    
+[31m[1m>[22m[39m[90m 
+31 |[39m     expect(respon
+se[33m.[39mstatus)[33m.
+[39mtoBe([35m200[39m)[33
+m;[39m
+     [90m    |[39m       
+                      
+[31m[1m^[22m[39m
+     [90m 32 |[39m     ex
+pect([33mArray[39m[33m.
+[39misArray(response[33m.
+[39mbody))[33m.[39mtoBe(
+[36mtrue[39m)[33m;[39m
+     [90m 33 |[39m     ex
+pect(response[33m.[39mbod
+y[33m.[39mlength)[33m.[
+39mtoBeGreaterThan([35m0[
+39m)[33m;[39m
+     [90m 34 |[39m     ex
+pect(response[33m.[39mbod
+y[[35m0[39m])[33m.[39mt
+oHaveProperty([32m'product
+_id'[39m)[33m;[39m[0m
+
+      at Object.toBe (tests
+/integration/inventory.test
+.js:31:29)
+
+Test Suites: 1 failed, 1 
+total
+Tests:       1 failed, 6 
+skipped, 7 total
+Snapshots:   0 total
+Time:        6.146 s
+Ran all test suites 
+matching ../tests/integrati
+on/inventory.test.js with 
+tests matching "3.1".
+Force exiting Jest: Have 
+you considered using 
+`--detectOpenHandles` to 
+detect async operations 
+that kept running after 
+all tests finished?

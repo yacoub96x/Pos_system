@@ -1,0 +1,363 @@
+﻿  console.log
+    [dotenv@17.3.1] injecting env (0) from .env -- tip: ≡ƒöÉ prevent building .env in docker: https://dotenvx.com/prebuild
+
+      at _log (server/node_modules/dotenv/lib/main.js:139:11)
+
+  console.log
+    [dotenv@17.3.1] injecting env (0) from .env -- tip: ΓÜÖ∩╕Å  suppress all logs with { quiet: true }
+
+      at _log (../node_modules/dotenv/lib/main.js:139:11)
+
+  console.error
+    Sale transaction failed: Error: Product ID 2 not found
+        at C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\src\routes\sales.js:56:29
+        at Array.map (<anonymous>)
+        at map (C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\src\routes\sales.js:48:36)
+        at sqliteTransaction (C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\node_modules\better-sqlite3\lib\methods\transaction.js:65:24)
+        at C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\src\routes\sales.js:115:7
+        at Layer.handleRequest (C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\node_modules\router\lib\layer.js:152:17)
+        at next (C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\node_modules\router\lib\route.js:157:13)
+        at Route.dispatch (C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\node_modules\router\lib\route.js:117:3)
+        at handle (C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\node_modules\router\index.js:435:11)
+        at Layer.handleRequest (C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\node_modules\router\lib\layer.js:152:17)
+        at C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\node_modules\router\index.js:295:15
+        at processParams (C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\node_modules\router\index.js:582:12)
+        at next (C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\node_modules\router\index.js:291:5)
+        at next (C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\src\middleware\auth.js:15:5)
+        at Layer.handleRequest (C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\node_modules\router\lib\layer.js:152:17)
+        at trimPrefix (C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\node_modules\router\index.js:342:13)
+        at C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\node_modules\router\index.js:297:9
+        at processParams (C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\node_modules\router\index.js:582:12)
+        at next (C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\node_modules\router\index.js:291:5)
+        at Function.handle (C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\node_modules\router\index.js:186:3)
+        at router (C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\node_modules\router\index.js:60:12)
+        at Layer.handleRequest (C:\Users\Yacoub\Desktop\projects\Pos_system\node_modules\router\lib\layer.js:152:17)
+        at trimPrefix (C:\Users\Yacoub\Desktop\projects\Pos_system\node_modules\router\index.js:342:13)
+        at C:\Users\Yacoub\Desktop\projects\Pos_system\node_modules\router\index.js:297:9
+        at processParams (C:\Users\Yacoub\Desktop\projects\Pos_system\node_modules\router\index.js:582:12)
+        at next (C:\Users\Yacoub\Desktop\projects\Pos_system\node_modules\router\index.js:291:5)
+        at C:\Users\Yacoub\Desktop\projects\Pos_system\node_modules\body-parser\lib\read.js:171:5
+        at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+        at invokeCallback (C:\Users\Yacoub\Desktop\projects\Pos_system\node_modules\raw-body\index.js:238:16)
+        at done (C:\Users\Yacoub\Desktop\projects\Pos_system\node_modules\raw-body\index.js:227:7)
+        at IncomingMessage.onEnd (C:\Users\Yacoub\Desktop\projects\Pos_system\node_modules\raw-body\index.js:287:7)
+        at IncomingMessage.emit (node:events:519:28)
+        at endReadableNT (node:internal/streams/readable:1698:12)
+        at processTicksAndRejections (node:internal/process/task_queues:90:21)
+
+    [0m [90m 117 |[39m     res[33m.[39mstatus([35m201[39m)[33m.[39mjson({ message[33m:[39m [32m'Sale processed successfully'[39m[33m,[39m [33m...[39mresult })[33m;[39m
+     [90m 118 |[39m   } [36mcatch[39m (err) {
+    [31m[1m>[22m[39m[90m 119 |[39m     console[33m.[39merror([32m'Sale transaction failed:'[39m[33m,[39m err)[33m;[39m
+     [90m     |[39m             [31m[1m^[22m[39m
+     [90m 120 |[39m     [36mif[39m (err[33m.[39mstatus [33m===[39m [35m400[39m) {
+     [90m 121 |[39m        [36mreturn[39m res[33m.[39mstatus([35m400[39m)[33m.[39mjson({ message[33m:[39m err[33m.[39mmessage })[33m;[39m
+     [90m 122 |[39m     }[0m
+
+      at error (server/src/routes/sales.js:119:13)
+      at Layer.handleRequest (server/node_modules/router/lib/layer.js:152:17)
+      at next (server/node_modules/router/lib/route.js:157:13)
+      at Route.dispatch (server/node_modules/router/lib/route.js:117:3)
+      at handle (server/node_modules/router/index.js:435:11)
+      at Layer.handleRequest (server/node_modules/router/lib/layer.js:152:17)
+      at server/node_modules/router/index.js:295:15
+      at processParams (server/node_modules/router/index.js:582:12)
+      at next (server/node_modules/router/index.js:291:5)
+      at next (server/src/middleware/auth.js:15:5)
+      at Layer.handleRequest (server/node_modules/router/lib/layer.js:152:17)
+      at trimPrefix (server/node_modules/router/index.js:342:13)
+      at server/node_modules/router/index.js:297:9
+      at processParams (server/node_modules/router/index.js:582:12)
+      at next (server/node_modules/router/index.js:291:5)
+      at Function.handle (server/node_modules/router/index.js:186:3)
+      at router (server/node_modules/router/index.js:60:12)
+      at Layer.handleRequest (../node_modules/router/lib/layer.js:152:17)
+      at trimPrefix (../node_modules/router/index.js:342:13)
+      at ../node_modules/router/index.js:297:9
+      at processParams (../node_modules/router/index.js:582:12)
+      at next (../node_modules/router/index.js:291:5)
+      at ../node_modules/body-parser/lib/read.js:171:5
+      at invokeCallback (../node_modules/raw-body/index.js:238:16)
+      at done (../node_modules/raw-body/index.js:227:7)
+      at IncomingMessage.onEnd (../node_modules/raw-body/index.js:287:7)
+
+  console.error
+    Sale transaction failed: Error: Product ID 3 not found
+        at C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\src\routes\sales.js:56:29
+        at Array.map (<anonymous>)
+        at map (C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\src\routes\sales.js:48:36)
+        at sqliteTransaction (C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\node_modules\better-sqlite3\lib\methods\transaction.js:65:24)
+        at C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\src\routes\sales.js:115:7
+        at Layer.handleRequest (C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\node_modules\router\lib\layer.js:152:17)
+        at next (C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\node_modules\router\lib\route.js:157:13)
+        at Route.dispatch (C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\node_modules\router\lib\route.js:117:3)
+        at handle (C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\node_modules\router\index.js:435:11)
+        at Layer.handleRequest (C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\node_modules\router\lib\layer.js:152:17)
+        at C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\node_modules\router\index.js:295:15
+        at processParams (C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\node_modules\router\index.js:582:12)
+        at next (C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\node_modules\router\index.js:291:5)
+        at next (C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\src\middleware\auth.js:15:5)
+        at Layer.handleRequest (C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\node_modules\router\lib\layer.js:152:17)
+        at trimPrefix (C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\node_modules\router\index.js:342:13)
+        at C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\node_modules\router\index.js:297:9
+        at processParams (C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\node_modules\router\index.js:582:12)
+        at next (C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\node_modules\router\index.js:291:5)
+        at Function.handle (C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\node_modules\router\index.js:186:3)
+        at router (C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\node_modules\router\index.js:60:12)
+        at Layer.handleRequest (C:\Users\Yacoub\Desktop\projects\Pos_system\node_modules\router\lib\layer.js:152:17)
+        at trimPrefix (C:\Users\Yacoub\Desktop\projects\Pos_system\node_modules\router\index.js:342:13)
+        at C:\Users\Yacoub\Desktop\projects\Pos_system\node_modules\router\index.js:297:9
+        at processParams (C:\Users\Yacoub\Desktop\projects\Pos_system\node_modules\router\index.js:582:12)
+        at next (C:\Users\Yacoub\Desktop\projects\Pos_system\node_modules\router\index.js:291:5)
+        at C:\Users\Yacoub\Desktop\projects\Pos_system\node_modules\body-parser\lib\read.js:171:5
+        at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+        at invokeCallback (C:\Users\Yacoub\Desktop\projects\Pos_system\node_modules\raw-body\index.js:238:16)
+        at done (C:\Users\Yacoub\Desktop\projects\Pos_system\node_modules\raw-body\index.js:227:7)
+        at IncomingMessage.onEnd (C:\Users\Yacoub\Desktop\projects\Pos_system\node_modules\raw-body\index.js:287:7)
+        at IncomingMessage.emit (node:events:519:28)
+        at endReadableNT (node:internal/streams/readable:1698:12)
+        at processTicksAndRejections (node:internal/process/task_queues:90:21)
+
+    [0m [90m 117 |[39m     res[33m.[39mstatus([35m201[39m)[33m.[39mjson({ message[33m:[39m [32m'Sale processed successfully'[39m[33m,[39m [33m...[39mresult })[33m;[39m
+     [90m 118 |[39m   } [36mcatch[39m (err) {
+    [31m[1m>[22m[39m[90m 119 |[39m     console[33m.[39merror([32m'Sale transaction failed:'[39m[33m,[39m err)[33m;[39m
+     [90m     |[39m             [31m[1m^[22m[39m
+     [90m 120 |[39m     [36mif[39m (err[33m.[39mstatus [33m===[39m [35m400[39m) {
+     [90m 121 |[39m        [36mreturn[39m res[33m.[39mstatus([35m400[39m)[33m.[39mjson({ message[33m:[39m err[33m.[39mmessage })[33m;[39m
+     [90m 122 |[39m     }[0m
+
+      at error (server/src/routes/sales.js:119:13)
+      at Layer.handleRequest (server/node_modules/router/lib/layer.js:152:17)
+      at next (server/node_modules/router/lib/route.js:157:13)
+      at Route.dispatch (server/node_modules/router/lib/route.js:117:3)
+      at handle (server/node_modules/router/index.js:435:11)
+      at Layer.handleRequest (server/node_modules/router/lib/layer.js:152:17)
+      at server/node_modules/router/index.js:295:15
+      at processParams (server/node_modules/router/index.js:582:12)
+      at next (server/node_modules/router/index.js:291:5)
+      at next (server/src/middleware/auth.js:15:5)
+      at Layer.handleRequest (server/node_modules/router/lib/layer.js:152:17)
+      at trimPrefix (server/node_modules/router/index.js:342:13)
+      at server/node_modules/router/index.js:297:9
+      at processParams (server/node_modules/router/index.js:582:12)
+      at next (server/node_modules/router/index.js:291:5)
+      at Function.handle (server/node_modules/router/index.js:186:3)
+      at router (server/node_modules/router/index.js:60:12)
+      at Layer.handleRequest (../node_modules/router/lib/layer.js:152:17)
+      at trimPrefix (../node_modules/router/index.js:342:13)
+      at ../node_modules/router/index.js:297:9
+      at processParams (../node_modules/router/index.js:582:12)
+      at next (../node_modules/router/index.js:291:5)
+      at ../node_modules/body-parser/lib/read.js:171:5
+      at invokeCallback (../node_modules/raw-body/index.js:238:16)
+      at done (../node_modules/raw-body/index.js:227:7)
+      at IncomingMessage.onEnd (../node_modules/raw-body/index.js:287:7)
+
+  console.error
+    Sale transaction failed: Error: Product ID 4 not found
+        at C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\src\routes\sales.js:56:29
+        at Array.map (<anonymous>)
+        at map (C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\src\routes\sales.js:48:36)
+        at sqliteTransaction (C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\node_modules\better-sqlite3\lib\methods\transaction.js:65:24)
+        at C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\src\routes\sales.js:115:7
+        at Layer.handleRequest (C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\node_modules\router\lib\layer.js:152:17)
+        at next (C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\node_modules\router\lib\route.js:157:13)
+        at Route.dispatch (C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\node_modules\router\lib\route.js:117:3)
+        at handle (C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\node_modules\router\index.js:435:11)
+        at Layer.handleRequest (C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\node_modules\router\lib\layer.js:152:17)
+        at C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\node_modules\router\index.js:295:15
+        at processParams (C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\node_modules\router\index.js:582:12)
+        at next (C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\node_modules\router\index.js:291:5)
+        at next (C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\src\middleware\auth.js:15:5)
+        at Layer.handleRequest (C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\node_modules\router\lib\layer.js:152:17)
+        at trimPrefix (C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\node_modules\router\index.js:342:13)
+        at C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\node_modules\router\index.js:297:9
+        at processParams (C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\node_modules\router\index.js:582:12)
+        at next (C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\node_modules\router\index.js:291:5)
+        at Function.handle (C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\node_modules\router\index.js:186:3)
+        at router (C:\Users\Yacoub\Desktop\projects\Pos_system\pos-system\server\node_modules\router\index.js:60:12)
+        at Layer.handleRequest (C:\Users\Yacoub\Desktop\projects\Pos_system\node_modules\router\lib\layer.js:152:17)
+        at trimPrefix (C:\Users\Yacoub\Desktop\projects\Pos_system\node_modules\router\index.js:342:13)
+        at C:\Users\Yacoub\Desktop\projects\Pos_system\node_modules\router\index.js:297:9
+        at processParams (C:\Users\Yacoub\Desktop\projects\Pos_system\node_modules\router\index.js:582:12)
+        at next (C:\Users\Yacoub\Desktop\projects\Pos_system\node_modules\router\index.js:291:5)
+        at C:\Users\Yacoub\Desktop\projects\Pos_system\node_modules\body-parser\lib\read.js:171:5
+        at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+        at invokeCallback (C:\Users\Yacoub\Desktop\projects\Pos_system\node_modules\raw-body\index.js:238:16)
+        at done (C:\Users\Yacoub\Desktop\projects\Pos_system\node_modules\raw-body\index.js:227:7)
+        at IncomingMessage.onEnd (C:\Users\Yacoub\Desktop\projects\Pos_system\node_modules\raw-body\index.js:287:7)
+        at IncomingMessage.emit (node:events:519:28)
+        at endReadableNT (node:internal/streams/readable:1698:12)
+        at processTicksAndRejections (node:internal/process/task_queues:90:21)
+
+    [0m [90m 117 |[39m     res[33m.[39mstatus([35m201[39m)[33m.[39mjson({ message[33m:[39m [32m'Sale processed successfully'[39m[33m,[39m [33m...[39mresult })[33m;[39m
+     [90m 118 |[39m   } [36mcatch[39m (err) {
+    [31m[1m>[22m[39m[90m 119 |[39m     console[33m.[39merror([32m'Sale transaction failed:'[39m[33m,[39m err)[33m;[39m
+     [90m     |[39m             [31m[1m^[22m[39m
+     [90m 120 |[39m     [36mif[39m (err[33m.[39mstatus [33m===[39m [35m400[39m) {
+     [90m 121 |[39m        [36mreturn[39m res[33m.[39mstatus([35m400[39m)[33m.[39mjson({ message[33m:[39m err[33m.[39mmessage })[33m;[39m
+     [90m 122 |[39m     }[0m
+
+      at error (server/src/routes/sales.js:119:13)
+      at Layer.handleRequest (server/node_modules/router/lib/layer.js:152:17)
+      at next (server/node_modules/router/lib/route.js:157:13)
+      at Route.dispatch (server/node_modules/router/lib/route.js:117:3)
+      at handle (server/node_modules/router/index.js:435:11)
+      at Layer.handleRequest (server/node_modules/router/lib/layer.js:152:17)
+      at server/node_modules/router/index.js:295:15
+      at processParams (server/node_modules/router/index.js:582:12)
+      at next (server/node_modules/router/index.js:291:5)
+      at next (server/src/middleware/auth.js:15:5)
+      at Layer.handleRequest (server/node_modules/router/lib/layer.js:152:17)
+      at trimPrefix (server/node_modules/router/index.js:342:13)
+      at server/node_modules/router/index.js:297:9
+      at processParams (server/node_modules/router/index.js:582:12)
+      at next (server/node_modules/router/index.js:291:5)
+      at Function.handle (server/node_modules/router/index.js:186:3)
+      at router (server/node_modules/router/index.js:60:12)
+      at Layer.handleRequest (../node_modules/router/lib/layer.js:152:17)
+      at trimPrefix (../node_modules/router/index.js:342:13)
+      at ../node_modules/router/index.js:297:9
+      at processParams (../node_modules/router/index.js:582:12)
+      at next (../node_modules/router/index.js:291:5)
+      at ../node_modules/body-parser/lib/read.js:171:5
+      at invokeCallback (../node_modules/raw-body/index.js:238:16)
+      at done (../node_modules/raw-body/index.js:227:7)
+      at IncomingMessage.onEnd (../node_modules/raw-body/index.js:287:7)
+
+node.exe : FAIL ../tests/in
+tegration/sales.test.js
+At line:1 char:1
++ & "C:\Program 
+Files\nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~
+    + CategoryInfo         
+     : NotSpecified: (FAI  
+  L ../tests/integration   
+ /sales.test.js:String)    
+ [], RemoteException
+    + FullyQualifiedErrorI 
+   d : NativeCommandError
+ 
+  Test Case 4 ΓÇö Sales 
+Processing
+    ├ù 4.1 - POST 
+/api/sales processes a 
+valid transaction (127 ms)
+    ├ù 4.2 - POST 
+/api/sales updates 
+customer loyalty points 
+(19 ms)
+    ΓêÜ 4.3 - GET 
+/api/sales returns 
+role-filtered history (43 
+ms)
+
+  ΓùÅ Test Case 4 ΓÇö 
+Sales Processing ΓÇ║ 4.1 - 
+POST /api/sales processes 
+a valid transaction
+
+    expect(received).toBe(e
+xpected) // Object.is 
+equality
+
+    Expected: 201
+    Received: 500
+
+    [0m [90m 38 |[39m   
+    [33m.[39msend(saleReq
+uest)[33m;[39m
+     [90m 39 |[39m
+    
+[31m[1m>[22m[39m[90m 
+40 |[39m     expect(respon
+se[33m.[39mstatus)[33m.
+[39mtoBe([35m201[39m)[33
+m;[39m
+     [90m    |[39m       
+                      
+[31m[1m^[22m[39m
+     [90m 41 |[39m     ex
+pect(response[33m.[39mbod
+y)[33m.[39mtoHaveProperty
+([32m'sale_id'[39m)[33m;
+[39m
+     [90m 42 |[39m     ex
+pect(response[33m.[39mbod
+y)[33m.[39mtoHaveProperty
+([32m'total'[39m)[33m;[
+39m
+     [90m 43 |[39m[0m
+
+      at Object.toBe (tests
+/integration/sales.test.js:
+40:29)
+
+  ΓùÅ Test Case 4 ΓÇö 
+Sales Processing ΓÇ║ 4.2 - 
+POST /api/sales updates 
+customer loyalty points
+
+    TypeError: Cannot read 
+properties of undefined 
+(reading 'loyalty_points')
+
+    [0m [90m 74 |[39m   
+  [36mconst[39m 
+customerAfter [33m=[39m d
+b[33m.[39mprepare([32m'S
+ELECT loyalty_points FROM 
+customers WHERE id = 1'[39
+m)[33m.[39m[36mget[39m(
+)[33m;[39m
+     [90m 75 |[39m     
+[90m// Assuming 1 point 
+per $ of total. Total for 
+$2.50 + tax (8%) is 
+$2.70[39m
+    
+[31m[1m>[22m[39m[90m 
+76 |[39m     expect(custom
+erAfter[33m.[39mloyalty_p
+oints)[33m.[39mtoBeGreate
+rThan(customerBefore[33m.
+[39mloyalty_points)[33m;[
+39m
+     [90m    |[39m       
+                   
+[31m[1m^[22m[39m
+     [90m 77 |[39m   
+})[33m;[39m
+     [90m 78 |[39m
+     [90m 79 |[39m   
+test([32m'4.3 - GET 
+/api/sales returns 
+role-filtered 
+history'[39m[33m,[39m 
+[36masync[39m () 
+[33m=>[39m {[0m
+
+      at 
+Object.loyalty_points (test
+s/integration/sales.test.js
+:76:26)
+
+Test Suites: 1 failed, 1 
+total
+Tests:       2 failed, 1 
+passed, 3 total
+Snapshots:   0 total
+Time:        3.326 s
+Ran all test suites 
+matching ../tests/integrati
+on/sales.test.js.
+Force exiting Jest: Have 
+you considered using 
+`--detectOpenHandles` to 
+detect async operations 
+that kept running after 
+all tests finished?

@@ -6,7 +6,7 @@ import { useEffect, useRef } from 'react';
  * @param {Function} onScan - Callback when a full barcode is scanned.
  * @param {number} timeout - Ms between keystrokes to consider it a human vs scanner.
  */
-const useBarcodeScanner = (onScan, timeout = 50) => {
+const useBarcodeScanner = (onScan, timeout = 5000) => {
   const barcodeBuffer = useRef('');
   const lastKeyTime = useRef(Date.now());
 
